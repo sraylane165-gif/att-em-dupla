@@ -1,0 +1,75 @@
+/* mexe no site todo */
+body {
+    background-color: #fde2f0; 
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* caixa branca do site */
+.container {
+    background-color: white;
+    padding: 200px; 
+    border-radius: 15px;
+    width: 600px;
+    text-align: center;
+}
+
+/* nome RS Beauty */
+h1 {
+    color: #d63384;
+    margin-top: -150px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* frase de baixo */
+.slogan {
+    color: #666;
+}
+
+/* parte de digitar */
+.pesquisa input {
+    padding: 10px;
+    width: 80%;
+    border-radius: 800px;
+    border: 1px solid #f1a7c4;
+}
+
+/* botão de pesquisar */
+.pesquisa button {
+    padding: 10px;
+    background-color: #d63384;
+    color: white;
+    border: none;
+    border-radius: 100px;
+}
+
+/* mensagem que aparece */
+#mensagem {
+    color: #d63384;
+    margin-top: 10px;
+}
+
+/* fotos tudo junto */
+.produtos {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+/* tamanho das palavras dos produtos*/ 
+.produto p {
+    font-size: 20px;
+}
+
+/* cada fotinha */
+.produto {
+    width: 250px;
+}
+
+/* imagem em si */
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+}

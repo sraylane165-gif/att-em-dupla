@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- nome que aparece lá em cima no navegador -->
+    <title>RS Beauty</title>
+
+    <!-- isso aqui é só pra mudar a letra -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- liga o html com o css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- essa div é tipo a caixa que segura tudo -->
+    <div class="container">
+
+        <!-- nome da loja grandão -->
+        <h1>RS BEAUTY</h1>
+
+        <!-- frasezinha só pra ficar bonito -->
+        <p class="slogan">RS Beauty feita para realçar o seu brilho!!</p>
+
+        <!-- parte da pesquisa -->
+        <div class="pesquisa">
+
+            <!-- lugar pra pessoa digitar qualquer coisa -->
+            <input type="text" id="produto" placeholder="Pesquisar produto">
+
+            <!-- botão que faz a coisa funcionar -->
+            <button onclick="pesquisarProduto()">Pesquisar</button>
+        </div>
+
+        <!-- aqui aparece o aviso -->
+        <p id="mensagem"></p>
+
+        <!-- parte das fotos -->
+        <div class="produtos">
+
+            <!-- foto 1 -->
+            <div class="produto">
+                <img src="image1.png">
+                <p>Batom Matte</p>
+            </div>
+
+            <!-- foto 2 -->
+            <div class="produto">
+                <img src="image2.png">
+                <p>Paleta de Sombras</p>
+            </div>
+
+            <!-- foto 3 -->
+            <div class="produto">
+                <img src="image.png">
+                <p>Base Líquida</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- isso aqui chama o javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
